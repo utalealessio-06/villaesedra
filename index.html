@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ristorante Villa Esedra · Cucina italiana a due passi da Villa Adriana, Tivoli</title>
+<meta name="description" content="Ristorante Villa Esedra a Tivoli, a due passi da Villa Adriana. Piatti di stagione tra la sala, la veranda e il giardino, a pranzo e a cena. Prenota il tuo tavolo online.">
+<meta name="theme-color" content="#F3EBDE">
+<meta property="og:title" content="Ristorante Villa Esedra · Tivoli">
+<meta property="og:description" content="La cucina italiana, sotto gli alberi di Tivoli. A due passi da Villa Adriana.">
+<meta property="og:type" content="restaurant">
+<meta property="og:image" content="images/hero-veranda.jpg">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Ristorante Villa Esedra",
+  "servesCuisine": "Italiana",
+  "image": "images/hero-veranda.jpg",
+  "telephone": "+39 0774 534913",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via di Villa Adriana, 51",
+    "addressLocality": "Tivoli",
+    "addressCountry": "IT"
+  },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.3", "reviewCount": "1193" },
+  "openingHours": ["12:00-15:00", "19:30-23:00"]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="top">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="Villa Esedra Ristorante, torna in alto">
+      <img src="images/logo.png" alt="Villa Esedra Ristorante" width="112" height="59">
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Principale">
+      <a href="#menu" data-spy="menu">La cucina</a>
+      <a href="#ambienti" data-spy="ambienti">Gli ambienti</a>
+      <a href="#recensioni" data-spy="recensioni">Dicono di noi</a>
+      <a href="#prenota" data-spy="prenota">Dove siamo</a>
+      <div class="nav-ctas-mobile">
+        <a class="btn btn-ghost" href="#menu">Menu</a>
+        <a class="btn btn-ghost" href="#dove-siamo">Dove siamo</a>
+        <a class="btn btn-solid" href="#prenota">Prenota ora</a>
+      </div>
+    </nav>
+
+    <div class="header-ctas">
+      <a class="btn btn-ghost btn-sm hide-sm" href="#menu">Menu</a>
+      <a class="btn btn-ghost btn-sm hide-sm" href="#dove-siamo">Dove siamo</a>
+      <a class="btn btn-solid btn-sm" href="#prenota">Prenota ora</a>
+      <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-photo-mobile">
+    <img src="images/hero-veranda.jpg" alt="La veranda di Villa Esedra, con i tavoli apparecchiati nella luce del giardino" width="1170" height="894" fetchpriority="high">
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><i class="dots" aria-hidden="true"></i>A due passi da Villa Adriana</p>
+      <h1>La cucina<br class="br-d"> italiana, <em>sotto gli<br class="br-d"> alberi</em> di Tivoli</h1>
+      <p class="lead">Piatti di stagione tra la sala, la veranda e il giardino. A pranzo e a cena.</p>
+
+      <div class="hero-ctas">
+        <a class="btn btn-solid btn-lg" href="#prenota">Prenota ora</a>
+        <a class="btn btn-ghost btn-lg" href="#menu">Menu</a>
+        <a class="link-arrow" href="#dove-siamo">Dove siamo <span aria-hidden="true">→</span></a>
+      </div>
+
+      <p class="rating" aria-label="Valutazione 4,3 su 5 su Google, 1.193 recensioni">
+        <span class="stars" aria-hidden="true"><i></i><i></i><i></i><i></i><i class="half"></i></span>
+        <strong>4,3 su Google</strong><span class="dot">·</span><span class="muted">1.193 recensioni</span>
+      </p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <img src="images/hero-veranda.jpg" alt="La veranda di Villa Esedra, con i tavoli apparecchiati nella luce del giardino" width="1170" height="894">
+      </div>
+
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 80 40" width="52" height="26" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 38V18a8 8 0 0 1 16 0v20M22 38V18a8 8 0 0 1 16 0v20M40 38V18a8 8 0 0 1 16 0v20M58 38V18a8 8 0 0 1 16 0v20M2 38h76M6 6h68" stroke-linecap="round"/></svg>
+        <span>A due passi<br>da Villa Adriana</span>
+      </div>
+
+      <a class="float-card" href="#menu" aria-label="Vai al menu: tagliolino calamari e vongole">
+        <img src="images/tagliolino-vongole.jpg" alt="" width="399" height="505" loading="lazy">
+        <p class="fc-title">Tagliolino calamari e vongole</p>
+        <p>con pomodoro secco</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ============ -->
+<section class="section section-paper" id="menu">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><i class="dots" aria-hidden="true"></i>La cucina</p>
+        <h2>Piatti <em>di stagione</em></h2>
+      </div>
+      <p class="section-intro">Pasta fresca, pesce e i sapori del territorio. Il menù cambia con le stagioni: questi sono alcuni dei piatti dello chef.</p>
+    </div>
+
+    <ul class="dishes">
+      <li class="dish">
+        <div class="dish-img"><img src="images/tortello-zucca.jpg" alt="Tortello di zucca mantovana con burro, salvia e granella di noci" width="399" height="505" loading="lazy"></div>
+        <p class="dish-cat">Primi</p>
+        <h3>Tortello di zucca mantovana</h3>
+        <p class="dish-desc">Burro, salvia e granella di noci</p>
+        <p class="dish-price"><span class="leader" aria-hidden="true"></span><span class="price tbd" title="Prezzo da inserire">€ —</span></p>
+      </li>
+      <li class="dish">
+        <div class="dish-img"><img src="images/creste-gamberi.jpg" alt="Creste ripiene di patate con burrata e gamberi rossi" width="399" height="505" loading="lazy"></div>
+        <p class="dish-cat">Primi</p>
+        <h3>Creste ai gamberi rossi</h3>
+        <p class="dish-desc">Ripiene di patate, con burrata e gamberi crudi e cotti</p>
+        <p class="dish-price"><span class="leader" aria-hidden="true"></span><span class="price tbd" title="Prezzo da inserire">€ —</span></p>
+      </li>
+      <li class="dish">
+        <div class="dish-img"><img src="images/tagliolino-vongole.jpg" alt="Tagliolino con calamari e vongole in piatto rosso" width="399" height="505" loading="lazy"></div>
+        <p class="dish-cat">Primi</p>
+        <h3>Tagliolino calamari e vongole</h3>
+        <p class="dish-desc">Con pomodoro secco</p>
+        <p class="dish-price"><span class="leader" aria-hidden="true"></span><span class="price tbd" title="Prezzo da inserire">€ —</span></p>
+      </li>
+      <li class="dish">
+        <div class="dish-img"><img src="images/tagliata-tonno.jpg" alt="Tagliata di tonno su crema di peperoni gialli" width="399" height="505" loading="lazy"></div>
+        <p class="dish-cat">Secondi</p>
+        <h3>Tagliata di tonno</h3>
+        <p class="dish-desc">Il secondo di mare</p>
+        <p class="dish-price"><span class="leader" aria-hidden="true"></span><span class="price tbd" title="Prezzo da inserire">€ —</span></p>
+      </li>
+    </ul>
+
+    <div class="menu-foot">
+      <a class="link-underline" href="menu.pdf" target="_blank" rel="noopener">Menù completo e carta dei vini <span aria-hidden="true">→</span></a>
+      <p class="muted">Opzioni vegetariane disponibili</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AMBIENTI ============ -->
+<section class="section section-sage" id="ambienti">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><i class="dots" aria-hidden="true"></i>Gli ambienti</p>
+        <h2>Dentro o fuori, <em>nel verde</em></h2>
+      </div>
+      <p class="section-intro">Una sala calda e raccolta, la veranda luminosa e il giardino tra alberi quasi centenari e il muro di gelsomino.</p>
+    </div>
+
+    <ul class="rooms">
+      <li class="room">
+        <div class="room-img"><img src="images/sala.jpg" alt="La sala interna, con i tavoli apparecchiati e le tende alle finestre" width="552" height="426" loading="lazy"></div>
+        <h3>La sala</h3>
+        <p>Per le cene e le sere d'inverno</p>
+      </li>
+      <li class="room">
+        <div class="room-img"><img src="images/veranda.jpg" alt="La veranda affacciata sul giardino" width="552" height="426" loading="lazy"></div>
+        <h3>La veranda</h3>
+        <p>Affacciata sul giardino</p>
+      </li>
+      <li class="room">
+        <div class="room-img"><img src="images/giardino.jpg" alt="Il giardino con i cipressi e i tavoli all'aperto" width="552" height="426" loading="lazy"></div>
+        <h3>Il giardino</h3>
+        <p>Tra i cipressi, nella bella stagione</p>
+      </li>
+    </ul>
+
+    <div class="events">
+      <div>
+        <p class="eyebrow"><i class="dots" aria-hidden="true"></i>Eventi</p>
+        <h3>Feste ed eventi privati</h3>
+        <p class="muted">Pranzi e cene per gruppi, tra la sala e il giardino. Vi rispondiamo con un preventivo su misura.</p>
+      </div>
+      <a class="btn btn-solid btn-lg" href="#prenota" data-evento>Chiedi un preventivo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RECENSIONI ============ -->
+<section class="section section-paper" id="recensioni">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow"><i class="dots" aria-hidden="true"></i>Dicono di noi</p>
+        <h2>Chi è passato <em>da qui</em></h2>
+      </div>
+      <p class="section-intro">Le parole dei clienti, prese dalle recensioni su Google.</p>
+    </div>
+
+    <div class="reviews">
+      <div class="review review-score">
+        <p class="score">4,3</p>
+        <span class="stars stars-lg" aria-label="4,3 stelle su 5"><i></i><i></i><i></i><i></i><i class="half"></i></span>
+        <p class="score-note">Media su Google, su 1.193 recensioni di chi ha pranzato e cenato da noi.</p>
+        <p class="score-src"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.5 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.5 5.8c4.4-4.1 7.1-10.1 7.1-17.5z"/><path fill="#FBBC05" d="M10.5 28.7c-.5-1.5-.8-3-.8-4.7s.3-3.2.8-4.7l-7.9-6.1C.9 16.4 0 20.1 0 24s.9 7.6 2.6 10.8l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.5-5.8c-2.1 1.4-4.9 2.3-8.4 2.3-6.3 0-11.6-4.2-13.5-9.9l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg> Dalle recensioni su Google Maps</p>
+      </div>
+
+      <figure class="review">
+        <span class="qmark" aria-hidden="true">“</span>
+        <blockquote>Il posto perfetto per pranzare dopo la visita a Villa Adriana, con una bella terrazza.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">G</span>Recensione su Google</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qmark" aria-hidden="true">“</span>
+        <blockquote>Bellissimo, dentro e fuori, pieno di piante. Il muro di gelsomino profuma tutto il pranzo.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">G</span>Recensione su Google</figcaption>
+      </figure>
+      <figure class="review">
+        <span class="qmark" aria-hidden="true">“</span>
+        <blockquote>Un posto dove pranzare con calma, all'ombra degli alberi. Cibo delizioso.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">G</span>Recensione su Google</figcaption>
+      </figure>
+    </div>
+
+    <ul class="chips" aria-label="Cosa dicono i clienti">
+      <li>Terrazza all'aperto</li>
+      <li>Opzioni vegetariane</li>
+      <li>Ideale dopo Villa Adriana</li>
+      <li>Pranzi di famiglia</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PRENOTA / DOVE SIAMO ============ -->
+<section class="section section-sage" id="prenota">
+  <span id="dove-siamo" class="anchor-offset" aria-hidden="true"></span>
+  <div class="wrap book-grid">
+    <div class="book-copy">
+      <p class="eyebrow"><i class="dots" aria-hidden="true"></i>Prenota</p>
+      <h2>Il tuo tavolo, <em>in 30 secondi</em></h2>
+      <p class="lead">Scegli giorno, ora e quante persone siete. Ti confermiamo noi con una telefonata. Preferisci parlare subito con qualcuno? Chiamaci.</p>
+
+      <dl class="info">
+        <div class="info-row">
+          <div><dt>Orari</dt><dd>Pranzo 12:00–15:00 · Cena 19:30–23:00</dd></div>
+        </div>
+        <div class="info-row">
+          <div><dt>Dove siamo</dt><dd>Via di Villa Adriana, 51 · Tivoli</dd></div>
+          <a class="info-link" href="https://www.google.com/maps/dir/?api=1&destination=Ristorante+Villa+Esedra+Via+di+Villa+Adriana+51+Tivoli" target="_blank" rel="noopener">Indicazioni <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="info-row">
+          <div><dt>Telefono</dt><dd>0774 534913</dd></div>
+          <a class="info-link" href="tel:+390774534913">Chiama <span aria-hidden="true">→</span></a>
+        </div>
+      </dl>
+    </div>
+
+    <div class="book-card">
+      <form id="book-form" novalidate>
+        <h3>Richiedi un tavolo</h3>
+        <p class="muted sub">La richiesta arriva direttamente al ristorante</p>
+
+        <div class="fields two">
+          <label class="field"><span>Giorno</span>
+            <select id="f-day" name="giorno" required></select>
+          </label>
+          <label class="field"><span>Persone</span>
+            <select id="f-people" name="persone" required>
+              <option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option value="11+">11 o più</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset class="field field-times">
+          <legend>Orario</legend>
+          <div class="times">
+            <label><input type="radio" name="orario" value="12:30"><span>12:30</span></label>
+            <label><input type="radio" name="orario" value="13:00" checked><span>13:00</span></label>
+            <label><input type="radio" name="orario" value="13:30"><span>13:30</span></label>
+            <label><input type="radio" name="orario" value="20:00"><span>20:00</span></label>
+            <label><input type="radio" name="orario" value="20:30"><span>20:30</span></label>
+          </div>
+        </fieldset>
+
+        <div class="fields two">
+          <label class="field"><span>Nome</span>
+            <input id="f-name" name="nome" type="text" autocomplete="name" placeholder="Il tuo nome" required>
+          </label>
+          <label class="field"><span>Telefono</span>
+            <input id="f-tel" name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="333 123 4567" required>
+          </label>
+        </div>
+
+        <label class="field field-note" id="note-wrap" hidden><span>Note</span>
+          <textarea id="f-note" name="note" rows="2" placeholder="Allergie, seggiolone, evento…"></textarea>
+        </label>
+        <button type="button" class="add-note" id="add-note">+ Aggiungi una nota</button>
+
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button class="btn btn-solid btn-block btn-lg" type="submit">Invia la richiesta</button>
+        <p class="fine">Nessun pagamento online · nessuna app</p>
+      </form>
+
+      <div class="book-done" id="book-done" hidden tabindex="-1">
+        <span class="done-mark" aria-hidden="true">✓</span>
+        <h3>Richiesta ricevuta</h3>
+        <p id="done-text">Vi richiamiamo per confermare il tavolo.</p>
+        <p class="fine">Se è urgente, chiamaci al <a href="tel:+390774534913">0774 534913</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="map" aria-label="Mappa: Via di Villa Adriana, 51, Tivoli">
+      <iframe title="Mappa di Ristorante Villa Esedra" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://maps.google.com/maps?q=Ristorante+Villa+Esedra,+Via+di+Villa+Adriana+51,+Tivoli&amp;hl=it&amp;z=16&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="f-brand">
+      <img src="images/logo.png" alt="Villa Esedra Ristorante" width="112" height="59" loading="lazy">
+      <p>La cucina italiana, sotto gli alberi di Tivoli.<br>A due passi da Villa Adriana.</p>
+    </div>
+    <div>
+      <h4>Orari</h4>
+      <p>Pranzo 12:00–15:00<br>Cena 19:30–23:00</p>
+    </div>
+    <div>
+      <h4>Dove siamo</h4>
+      <p>Via di Villa Adriana, 51<br>Tivoli (RM)</p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&destination=Ristorante+Villa+Esedra+Via+di+Villa+Adriana+51+Tivoli" target="_blank" rel="noopener">Indicazioni →</a></p>
+    </div>
+    <div>
+      <h4>Contatti</h4>
+      <p><a href="tel:+390774534913">0774 534913</a></p>
+      <p><a href="#prenota">Prenota online →</a></p>
+    </div>
+  </div>
+  <div class="wrap footer-bar">
+    <span>© 2026 Ristorante Villa Esedra</span>
+    <span>Sito di <a href="https://au-studio.it" target="_blank" rel="noopener">AU Studio</a></span>
+  </div>
+</footer>
+
+<!-- barra fissa mobile -->
+<div class="dock" role="navigation" aria-label="Azioni rapide">
+  <a class="dock-book" href="#prenota">Prenota</a>
+  <a class="dock-call" href="tel:+390774534913">Chiama</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
